@@ -24,7 +24,7 @@ public class CustomerClientCallController {
 		return res;
 	}
 	
-	@PostMapping("/getCustomerDetailsByReferenceNo")
+	@PostMapping("/getCustomerDetailsByCustomerId")
 	public PersonalInfoDto getCustomerDetailsByCustomerId(@RequestBody String customerId) {
 		
 		PersonalInfoDto res = CustomerClientCallService.getCustomerDetailsByCustomerId(customerId);

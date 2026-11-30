@@ -22,7 +22,6 @@ import com.maan.eway.entity.EserviceCustomerLocation;
 import com.maan.eway.common.req.CommonErrorModuleReq;
 import com.maan.eway.req.CustomerChangesSaveReq;
 import com.maan.eway.req.CustomerDetailsReq;
-import com.maan.eway.req.CustomerLocationReq;
 import com.maan.eway.req.EserviceCustomerSaveReq;
 import com.maan.eway.req.EserviceCustomerSearchVrtinReq;
 import com.maan.eway.req.GetAllCustomerDetailsReq;
@@ -36,6 +35,7 @@ import com.maan.eway.common.service.impl.FetchErrorDescServiceImpl;
 import com.maan.eway.error.Error;
 import com.maan.eway.common.res.SuccessRes;
 import com.maan.eway.common.service.PrintReqService;
+
 
 
 
@@ -58,7 +58,7 @@ public class EserviceCustomerDetailsController {
 	//private ClaimCustomerDetailsServiceImpl claimCustomerDetailsService;
 	
 	
-	@PreAuthorize("hasAnyRole('ROLE_APPROVER','ROLE_USER','ROLE_ADMIN')")
+	//@PreAuthorize("hasAnyAuthority('ROLE_APPROVER','ROLE_USER','ROLE_ADMIN')")
 	@PostMapping("/savecustomerdetails")
 	public ResponseEntity<CommonRes> saveCustomerDetails(@RequestBody EserviceCustomerSaveReq req) {
 		
